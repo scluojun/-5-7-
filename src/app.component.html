@@ -1,0 +1,15 @@
+
+@switch (wiscService.currentStep()) {
+  @case ('landing') {
+    <app-landing />
+  }
+  @case ('register') {
+    <app-register />
+  }
+  @case ('test') {
+    <app-test-session />
+  }
+  @case ('finish') {
+    <app-thank-you />
+  }
+}
